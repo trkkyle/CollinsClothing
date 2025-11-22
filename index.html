@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collins Clothing | Premium Fashion</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+    
+    <main class="container mx-auto px-4 py-8">
+        <!-- Hero Section -->
+        <section class="hero bg-gradient-to-r from-indigo-500 to-purple-600 rounded-xl p-8 text-white mb-12">
+            <div class="max-w-2xl">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Elevate Your Style</h1>
+                <p class="text-xl mb-6">Discover our premium collection of clothing designed for the modern individual</p>
+                <a href="products.html" class="bg-white text-indigo-600 px-6 py-3 rounded-lg font-medium hover:bg-gray-100 transition duration-300 inline-block">Shop Now</a>
+            </div>
+        </section>
+
+        <!-- Featured Categories -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center">Shop by Category</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="category-card relative overflow-hidden rounded-xl h-64">
+                    <img src="http://static.photos/fashion/640x360/1" alt="Men's Collection" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                        <a href="products.html?category=men" class="text-white text-2xl font-bold hover:underline">Men's Collection</a>
+                    </div>
+                </div>
+                <div class="category-card relative overflow-hidden rounded-xl h-64">
+                    <img src="http://static.photos/fashion/640x360/2" alt="Women's Collection" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                        <a href="products.html?category=women" class="text-white text-2xl font-bold hover:underline">Women's Collection</a>
+                    </div>
+                </div>
+                <div class="category-card relative overflow-hidden rounded-xl h-64">
+                    <img src="http://static.photos/fashion/640x360/3" alt="Accessories" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                        <a href="products.html?category=accessories" class="text-white text-2xl font-bold hover:underline">Accessories</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 text-center">Featured Products</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="featured-products">
+                <!-- Products will be loaded via JavaScript -->
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="bg-gray-100 rounded-xl p-8 text-center">
+            <h2 class="text-3xl font-bold mb-4">Join Our Fashion Community</h2>
+            <p class="text-lg mb-6 max-w-2xl mx-auto">Sign up for our newsletter to receive exclusive offers and style tips</p>
+            <form class="max-w-md mx-auto flex">
+                <input type="email" placeholder="Your email address" class="flex-grow px-4 py-2 rounded-l-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <button type="submit" class="bg-indigo-600 text-white px-6 py-2 rounded-r-lg hover:bg-indigo-700 transition duration-300">Subscribe</button>
+            </form>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+        // Load featured products
+        document.addEventListener('DOMContentLoaded', function() {
+            loadFeaturedProducts();
+        });
+    </script>
+</body>
+</html>
